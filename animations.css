@@ -1,0 +1,406 @@
+/* =====================================
+   AIKYAM MUN 2026
+   ANIMATIONS
+===================================== */
+
+/* =============================
+   Fade Up
+============================= */
+
+.fade-up{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    animation:fadeUp .9s ease forwards;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =============================
+   Fade Left
+============================= */
+
+.fade-left{
+
+    opacity:0;
+
+    transform:translateX(-60px);
+
+    animation:fadeLeft .9s ease forwards;
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* =============================
+   Fade Right
+============================= */
+
+.fade-right{
+
+    opacity:0;
+
+    transform:translateX(60px);
+
+    animation:fadeRight .9s ease forwards;
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* =============================
+   Zoom In
+============================= */
+
+.zoom-in{
+
+    opacity:0;
+
+    transform:scale(.85);
+
+    animation:zoomIn .8s ease forwards;
+
+}
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.85);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* =============================
+   Floating Animation
+============================= */
+
+.float{
+
+    animation:floating 5s ease-in-out infinite;
+
+}
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =============================
+   Gold Pulse
+============================= */
+
+.pulse-gold{
+
+    animation:pulseGold 2.5s infinite;
+
+}
+
+@keyframes pulseGold{
+
+    0%{
+
+        box-shadow:0 0 0 rgba(212,175,55,0);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 30px rgba(212,175,55,.35);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 0 rgba(212,175,55,0);
+
+    }
+
+}
+
+/* =============================
+   Shine Effect
+============================= */
+
+.shine{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.shine::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:60%;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,.35),
+
+        transparent
+
+    );
+
+    transform:skewX(-25deg);
+
+    transition:.8s;
+
+}
+
+.shine:hover::before{
+
+    left:150%;
+
+}
+
+/* =============================
+   Hover Lift
+============================= */
+
+.hover-lift{
+
+    transition:.35s ease;
+
+}
+
+.hover-lift:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* =============================
+   Hover Scale
+============================= */
+
+.hover-scale{
+
+    transition:.35s ease;
+
+}
+
+.hover-scale:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* =============================
+   Rotate Hover
+============================= */
+
+.rotate-hover{
+
+    transition:.45s ease;
+
+}
+
+.rotate-hover:hover{
+
+    transform:rotate(5deg);
+
+}
+
+/* =============================
+   Glow Border
+============================= */
+
+.glow-border{
+
+    transition:.35s ease;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+.glow-border:hover{
+
+    border-color:var(--gold);
+
+    box-shadow:
+
+        0 0 25px rgba(212,175,55,.28);
+
+}
+
+/* =============================
+   Gradient Text
+============================= */
+
+.gold-gradient{
+
+    background:linear-gradient(
+
+        90deg,
+
+        #f8df88,
+
+        #d4af37,
+
+        #fff2bf
+
+    );
+
+    -webkit-background-clip:text;
+
+    background-clip:text;
+
+    color:transparent;
+
+}
+
+/* =============================
+   Reveal Delay Helpers
+============================= */
+
+.delay-1{
+
+    animation-delay:.2s;
+
+}
+
+.delay-2{
+
+    animation-delay:.4s;
+
+}
+
+.delay-3{
+
+    animation-delay:.6s;
+
+}
+
+.delay-4{
+
+    animation-delay:.8s;
+
+}
+
+.delay-5{
+
+    animation-delay:1s;
+
+}
+
+/* =============================
+   Smooth Transition
+============================= */
+
+.smooth{
+
+    transition:.35s ease;
+
+}
+/* =====================================
+   JS SCROLL REVEAL SUPPORT
+===================================== */
+
+.fade-up,
+.fade-left,
+.fade-right,
+.zoom-in{
+
+    animation-fill-mode:forwards;
+
+}

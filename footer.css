@@ -1,0 +1,104 @@
+/* =====================================
+   AIKYAM MUN 2026
+   FOOTER
+===================================== */
+
+footer{
+
+    position:relative;
+
+    width:100%;
+
+    padding:40px 20px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.03);
+
+    backdrop-filter:blur(12px);
+
+    -webkit-backdrop-filter:blur(12px);
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+    overflow:hidden;
+
+}
+
+/* Decorative Top Line */
+
+footer::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:180px;
+
+    height:2px;
+
+    background:linear-gradient(
+    90deg,
+    transparent,
+    var(--gold),
+    transparent);
+
+}
+
+/* Copyright */
+
+footer p{
+
+    margin:8px 0;
+
+    font-size:.95rem;
+
+    color:var(--text);
+
+    letter-spacing:.5px;
+
+}
+
+/* Developer Credit */
+
+footer .developer{
+
+    color:var(--gold);
+
+    font-weight:600;
+
+    transition:.3s ease;
+
+}
+
+footer .developer:hover{
+
+    letter-spacing:2px;
+
+    color:var(--gold-hover);
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    footer{
+
+        padding:30px 15px;
+
+    }
+
+    footer p{
+
+        font-size:.85rem;
+
+    }
+
+}

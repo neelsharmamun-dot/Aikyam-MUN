@@ -1,0 +1,226 @@
+/* ======================================
+   AIKYAM MUN 2026
+   NAVBAR
+====================================== */
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+}
+
+.navbar{
+    width:92%;
+    max-width:1400px;
+    margin:18px auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:14px 30px;
+
+    background:rgba(15,15,15,.45);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+    transition:.35s ease;
+}
+
+.navbar:hover{
+    border-color:rgba(212,175,55,.35);
+}
+
+/* Logo */
+
+.logo img{
+    height:65px;
+    transition:.35s ease;
+}
+
+.logo img:hover{
+    transform:scale(1.08);
+}
+
+/* Navigation */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:34px;
+    list-style:none;
+}
+
+.nav-links a{
+
+    position:relative;
+
+    font-size:.95rem;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+    color:#fff;
+
+    transition:.3s;
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#d4af37;
+
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active{
+
+    color:#d4af37;
+
+}
+
+.nav-links a:hover::after,
+.nav-links .active::after{
+
+    width:100%;
+
+}
+
+/* Register Button */
+
+.register-btn{
+
+    padding:12px 24px;
+
+    background:#d4af37;
+
+    color:#000;
+
+    border-radius:50px;
+
+    font-weight:700;
+
+    transition:.35s ease;
+}
+
+.register-btn:hover{
+
+    background:#f4d87c;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(212,175,55,.35);
+
+}
+
+/* Mobile */
+
+.menu-btn{
+
+    display:none;
+
+    font-size:1.6rem;
+
+    color:#fff;
+
+    cursor:pointer;
+
+}
+
+/* Sticky */
+
+header.scrolled .navbar{
+
+    margin-top:10px;
+
+    background:rgba(10,10,10,.75);
+
+    border-color:rgba(212,175,55,.25);
+
+}
+
+/* Responsive */
+
+@media(max-width:1000px){
+
+    .nav-links{
+
+        position:absolute;
+
+        top:100%;
+
+        left:0;
+
+        width:100%;
+
+        background:#0b0b0b;
+
+        border-radius:18px;
+
+        margin-top:15px;
+
+        padding:25px;
+
+        display:none;
+
+        flex-direction:column;
+
+        gap:22px;
+
+    }
+
+    .nav-links.active{
+
+        display:flex;
+
+    }
+
+    .register-btn{
+
+        display:none;
+
+    }
+
+    .menu-btn{
+
+        display:block;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .logo img{
+
+        height:55px;
+
+    }
+
+    .navbar{
+
+        padding:12px 18px;
+
+    }
+
+}
